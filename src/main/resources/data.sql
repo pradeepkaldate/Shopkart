@@ -11,4 +11,10 @@ INSERT INTO shop_admin (username, password, email, security_key) VALUES
 INSERT INTO product (name, category, brand, price, image, stock, discount) VALUES
 ('Wireless Headphones', 'Electronics', 'SoundMax', 2499.00, 'headphone.jpg', 40, 10.0),
 ('Stainless Steel Bottle', 'Home', 'HydroLife', 799.00, 'water-bottle.jpg', 120, 0.0),
-('Running Shoes', 'Fashion', 'Stride', 3499.00, 'shoes.jpg', 25, 15.0);
+('Running Shoes', 'Fashion', 'Stride', 3499.00, 'shoes.jpg', 25, 15.0),
+('Dove Shampoo', 'Personal Care', 'Dove', 299.00, 'dove shampoo.jpg', 80, 5.0),
+('iPhone 16', 'Electronics', 'Apple', 79999.00, 'iphone16.jpg', 12, 0.0),
+('Laptop', 'Electronics', 'TechPro', 54999.00, 'laptop.jpg', 18, 8.0),
+('Gel Pen Set', 'Stationery', 'WriteWell', 149.00, 'pen.jpg', 200, 0.0),
+('Cotton Shirt', 'Fashion', 'UrbanFit', 1299.00, 'shirt.jpg', 45, 12.0),
+('Leather Wallet', 'Accessories', 'Crafted', 899.00, 'wallet.jpg', 60, 0.0);
