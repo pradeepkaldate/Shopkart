@@ -35,4 +35,5 @@ build/
 ### Others ###
 bin/
 .env
-uploads/
+# User-uploaded profile pictures (seed product images live under uploads/product/)
+uploads/customer/

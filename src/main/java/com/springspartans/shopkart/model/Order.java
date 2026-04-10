@@ -46,7 +46,7 @@ public class Order
 	@Column(columnDefinition = "TIMESTAMP DEFAULT NULL")
 	private Timestamp delivered_date;
 	
-	@Column(columnDefinition = "ENUM('Pending', 'Shipped', 'Delivered', 'Cancelled') DEFAULT 'Pending'")
+	@Column(nullable = false, length = 20)
 	@Enumerated(EnumType.STRING)
 	private OrderStatus status = OrderStatus.Pending;
 	

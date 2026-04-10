@@ -10,6 +10,6 @@ import com.springspartans.shopkart.model.Admin;
 
 @Repository
 public interface AdminRepository extends JpaRepository<Admin, Integer>{
-	 @Query(value="SELECT * FROM admin WHERE email=?", nativeQuery=true)
+	 @Query(value = "SELECT * FROM shop_admin WHERE email = ?", nativeQuery = true)
 	 Optional<Admin> findByEmail(String email);
 }
