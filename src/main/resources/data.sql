@@ -11,4 +11,5 @@ INSERT INTO shop_admin (username, password, email, security_key) VALUES
 INSERT INTO product (name, category, brand, price, image, stock, discount) VALUES
 ('Wireless Headphones', 'Electronics', 'SoundMax', 2499.00, 'headphone.jpg', 40, 10.0),
 ('Stainless Steel Bottle', 'Home', 'HydroLife', 799.00, 'water-bottle.jpg', 120, 0.0),
+('Stainless Steel Bottle', 'Home', 'HydroLife', 799.00, 'water-bottle.jpg', 120, 0.0),
 ('Running Shoes', 'Fashion', 'Stride', 3499.00, 'shoes.jpg', 25, 15.0);
